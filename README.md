@@ -1,3 +1,5 @@
+[![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125) ![rank](https://make.fun/badge/best-curling-game-20261228-2125/rank.svg) ![reward](https://make.fun/badge/best-curling-game-20261228-2125/reward.svg)
+
 # Button & Brush — Curling
 
 A complete curling match in the browser: three ends against a rival
